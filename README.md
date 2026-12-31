@@ -6,6 +6,7 @@ GOAL reporting site for Mangold & Associates. Static HTML, no build step, no dep
 | --- | --- |
 | `index.html` | Report hub: 60 and 30 day account snapshots, one card per report |
 | `reports/campaign-overview.html` | Auto and Home together, life of the campaigns (Nov 17 to Dec 31, 2026) |
+| `reports/30-day-comparison.html` | Auto and Home together, Dec 2 to Dec 31, 2026 compared with Nov 2 to Dec 1, 2026 |
 | `reports/auto-campaign.html` | Auto (IA), last 60 days (Nov 2 to Dec 31, 2026) and last 30 days (Dec 2 to Dec 31, 2026) |
 | `reports/home-campaign.html` | Home (IA), last 60 days and last 30 days |
 
